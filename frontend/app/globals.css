@@ -1,0 +1,186 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* LegalAI Theme - Professional law firm aesthetic */
+:root {
+  /* Soft ecru/beige background */
+  --background: oklch(0.97 0.01 85);
+  --foreground: oklch(0.25 0.02 60);
+
+  /* Cards with subtle warmth */
+  --card: oklch(0.99 0.005 85);
+  --card-foreground: oklch(0.25 0.02 60);
+
+  --popover: oklch(0.99 0.005 85);
+  --popover-foreground: oklch(0.25 0.02 60);
+
+  /* Primary - soft dark grey/charcoal */
+  --primary: oklch(0.3 0.01 60);
+  --primary-foreground: oklch(0.98 0.005 85);
+
+  /* Secondary - light warm grey */
+  --secondary: oklch(0.94 0.01 85);
+  --secondary-foreground: oklch(0.3 0.01 60);
+
+  /* Muted tones */
+  --muted: oklch(0.93 0.01 85);
+  --muted-foreground: oklch(0.5 0.01 60);
+
+  /* Accent - very subtle warm tone */
+  --accent: oklch(0.95 0.01 85);
+  --accent-foreground: oklch(0.3 0.01 60);
+
+  /* Destructive/Risk - Burgundy/pastel red */
+  --destructive: oklch(0.5 0.15 25);
+  --destructive-foreground: oklch(0.98 0.01 85);
+
+  /* Risk highlight colors */
+  --risk-high: oklch(0.55 0.14 25);
+  --risk-high-bg: oklch(0.95 0.03 25);
+  --risk-medium: oklch(0.65 0.12 60);
+  --risk-medium-bg: oklch(0.96 0.02 60);
+
+  --border: oklch(0.9 0.01 85);
+  --input: oklch(0.92 0.01 85);
+  --ring: oklch(0.5 0.15 25);
+
+  --radius: 0.5rem;
+
+  /* Sidebar */
+  --sidebar: oklch(0.98 0.008 85);
+  --sidebar-foreground: oklch(0.25 0.02 60);
+  --sidebar-primary: oklch(0.3 0.01 60);
+  --sidebar-primary-foreground: oklch(0.98 0.005 85);
+  --sidebar-accent: oklch(0.94 0.01 85);
+  --sidebar-accent-foreground: oklch(0.3 0.01 60);
+  --sidebar-border: oklch(0.9 0.01 85);
+  --sidebar-ring: oklch(0.5 0.15 25);
+}
+
+.dark {
+  /* Dark mode - professional dark theme */
+  --background: oklch(0.18 0.01 60);
+  --foreground: oklch(0.93 0.01 85);
+
+  --card: oklch(0.22 0.01 60);
+  --card-foreground: oklch(0.93 0.01 85);
+
+  --popover: oklch(0.22 0.01 60);
+  --popover-foreground: oklch(0.93 0.01 85);
+
+  --primary: oklch(0.93 0.01 85);
+  --primary-foreground: oklch(0.18 0.01 60);
+
+  --secondary: oklch(0.28 0.01 60);
+  --secondary-foreground: oklch(0.93 0.01 85);
+
+  --muted: oklch(0.28 0.01 60);
+  --muted-foreground: oklch(0.65 0.01 85);
+
+  --accent: oklch(0.28 0.01 60);
+  --accent-foreground: oklch(0.93 0.01 85);
+
+  --destructive: oklch(0.55 0.16 25);
+  --destructive-foreground: oklch(0.95 0.01 85);
+
+  --risk-high: oklch(0.6 0.16 25);
+  --risk-high-bg: oklch(0.25 0.05 25);
+  --risk-medium: oklch(0.7 0.1 60);
+  --risk-medium-bg: oklch(0.25 0.03 60);
+
+  --border: oklch(0.32 0.01 60);
+  --input: oklch(0.28 0.01 60);
+  --ring: oklch(0.6 0.16 25);
+
+  --sidebar: oklch(0.2 0.01 60);
+  --sidebar-foreground: oklch(0.93 0.01 85);
+  --sidebar-primary: oklch(0.93 0.01 85);
+  --sidebar-primary-foreground: oklch(0.18 0.01 60);
+  --sidebar-accent: oklch(0.28 0.01 60);
+  --sidebar-accent-foreground: oklch(0.93 0.01 85);
+  --sidebar-border: oklch(0.32 0.01 60);
+  --sidebar-ring: oklch(0.6 0.16 25);
+}
+
+@theme inline {
+  --font-sans: "Inter", "Inter Fallback", sans-serif;
+  --font-mono: "Geist Mono", "Geist Mono Fallback", monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-risk-high: var(--risk-high);
+  --color-risk-high-bg: var(--risk-high-bg);
+  --color-risk-medium: var(--risk-medium);
+  --color-risk-medium-bg: var(--risk-medium-bg);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom animations */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slide-down {
+  from {
+    opacity: 0;
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.4s ease-out forwards;
+}
+
+.animate-slide-down {
+  animation: slide-down 0.3s ease-out forwards;
+  overflow: hidden;
+}

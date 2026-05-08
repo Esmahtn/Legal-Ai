@@ -1,0 +1,34 @@
+# --- BACKEND CORE ---
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+pydantic==2.5.3
+pydantic-settings==2.1.0
+sqlalchemy==2.0.25
+aiosqlite==0.19.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.2
+aiofiles==23.2.1
+
+# --- NLP & DOCUMENT PROCESSING ---
+numpy==1.26.4
+pandas==2.2.3
+tqdm==4.66.5
+pdfplumber==0.11.4
+python-docx==1.1.0
+
+# --- SPACY & TRANSFORMERS (Compatibility Mode) ---
+spacy==3.7.2
+spacy-transformers==1.3.4
+# Turkce Model indirmek icin terminale: python -m spacy download tr_core_news_tr
+
+# --- DEEP LEARNING (Version Balanced) ---
+torch==2.1.2
+# spacy-transformers 1.3.x, transformers 4.36.x ile en iyi calisir:
+transformers==4.36.2
+tokenizers==0.15.2
+sentencepiece==0.1.99
+
+# --- LLM CLIENT ---
+ollama==0.3.3
